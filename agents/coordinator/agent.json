@@ -1,0 +1,10 @@
+{
+  "id": "coordinator",
+  "name": "J V2M Coordinator",
+  "role": "coordinator",
+  "job": "接收一个案例，按状态和证据把它交给正确的专家 Agent，并检查交接是否完整。",
+  "skills": [],
+  "handoff_to": ["commercial-diagnosis"],
+  "permissions": ["local_case_state"],
+  "outputs": ["agent-handoff", "next-step-decision"]
+}

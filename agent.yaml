@@ -1,0 +1,80 @@
+api_version: agent/v1alpha
+id: j-v2m
+name: J V2M
+version: 0.4.0
+tagline: 把真实任务接到 AI 上，做成能验证的交付
+job: 帮助用户从真实任务中找到值得解决的商业问题，把能力或 AI 想法收敛成可使用、可检查、可验证的小交付。
+wake:
+  mode: on_demand
+state:
+  scope: case_scoped
+  storage: local_json
+local_commands: [rank, remember, recall]
+skills:
+  - commercial-research
+  - weekly-review
+  - commercial-diagnosis
+  - demand-discovery
+  - ai-application-landing
+  - pilot-validation
+  - feedback-review
+  - ai-weekly-brief
+agents:
+  - commercial-research
+  - weekly-review
+  - coordinator
+  - commercial-diagnosis
+  - demand-discovery
+  - ai-application-landing
+  - pilot-validation
+  - feedback-review
+  - ai-weekly-brief
+workflow:
+  - id: commercial-research
+    agent: commercial-research
+    from_status: landing_ready
+    skill: commercial-research
+    artifact: commercial_research
+    next_status: landing_ready
+  - id: weekly-review
+    agent: weekly-review
+    from_status: landing_ready
+    skill: weekly-review
+    artifact: weekly_review
+    next_status: landing_ready
+  - id: diagnose
+    agent: commercial-diagnosis
+    from_status: diagnose_ready
+    skill: commercial-diagnosis
+    artifact: diagnose
+    next_status: diagnosis_ready
+  - id: discover
+    agent: demand-discovery
+    from_status: diagnosis_ready
+    skill: demand-discovery
+    artifact: discover
+    next_status: discovery_ready
+  - id: land
+    agent: ai-application-landing
+    from_status: discovery_ready
+    skill: ai-application-landing
+    artifact: land
+    next_status: landing_ready
+  - id: pilot
+    agent: pilot-validation
+    from_status: landing_ready
+    skill: pilot-validation
+    artifact: pilot
+    next_status: awaiting_feedback
+  - id: review-feedback
+    agent: feedback-review
+    from_status: feedback_recorded
+    skill: feedback-review
+    artifact: feedback_review
+    next_status: feedback_reviewed
+  - id: weekly-brief
+    agent: ai-weekly-brief
+    from_status: landing_ready
+    skill: ai-weekly-brief
+    artifact: weekly_brief
+    next_status: landing_ready

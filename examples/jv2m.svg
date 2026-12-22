@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 274" width="1200" height="274" role="img" aria-labelledby="title desc">
+<title id="title">J V2M · Value to Market</title>
+<desc id="desc">Research flows into eight specialist roles, an evidence review and a decision.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081d2a"/><stop offset="1" stop-color="#103944"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#90eeda" opacity=".22"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#48e5bd" stop-opacity=".22"/><stop offset="1" stop-color="#48e5bd" stop-opacity="0"/></radialGradient>
+ <g id="role"><circle r="9" fill="#0f3541" stroke="#78dfc8" stroke-width="2"/><circle r="3" fill="#78dfc8"/></g>
+</defs>
+<rect width="1200" height="274" rx="22" fill="url(#bg)"/>
+<rect x="505" width="682" height="274" rx="14" fill="url(#dots)"/>
+<ellipse cx="972" cy="135" rx="215" ry="138" fill="url(#glow)"/>
+<g transform="translate(58 69)">
+ <path d="M4 0 H85 L62 68 Q56 91 31 91 H0 L8 67 H32 Q38 67 40 59 L51 24 H4 Z" fill="#73ebc2"/>
+ <path d="M76 91 L104 5 H132 L104 91Z" fill="#fcba73"/>
+</g>
+<g font-family="Arial, sans-serif"><text x="211" y="158" font-size="110" letter-spacing="-6" font-weight="bold" fill="#f6fafb">J V2M</text>
+<text x="61" y="218" font-size="27" letter-spacing="8" fill="#b0dcd9">VALUE TO MARKET</text></g>
+<g stroke="#68b5ab" stroke-width="2.5" fill="none">
+ <path d="M605 133 C670 133 655 57 740 57 H822 C907 57 880 133 962 133 M605 133 C670 133 675 107 740 107 H822 C888 107 892 133 962 133 M605 133 C670 133 675 159 740 159 H822 C888 159 892 133 962 133 M605 133 C670 133 655 209 740 209 H822 C907 209 880 133 962 133"/>
+ <path d="M962 133 H1110" stroke="#79ebc7" stroke-width="4"/>
+ <path d="M962 153 V191 Q962 209 945 209 H891" stroke="#fcba73" stroke-dasharray="6 5"/><path d="M899 202 L891 209 L899 216" stroke="#fcba73"/>
+</g>
+<g fill="#103642" stroke="#8bebd2" stroke-width="3"><rect x="588" y="116" width="34" height="34" rx="6"/><rect x="595" y="123" width="20" height="20" rx="3"/><path d="M962 108 L987 133 L962 158 L937 133Z" fill="#fcba73" stroke="#fcba73"/></g>
+<use href="#role" x="740" y="57"/><use href="#role" x="822" y="57"/><use href="#role" x="740" y="107"/><use href="#role" x="822" y="107"/><use href="#role" x="740" y="159"/><use href="#role" x="822" y="159"/><use href="#role" x="740" y="209"/><use href="#role" x="822" y="209"/>
+<circle cx="1107" cy="133" r="35" stroke="#7cf0c9" stroke-opacity=".4" fill="none"/><circle cx="1107" cy="133" r="26" fill="#73ebc2"/><path d="M1094 133 L1103 142 L1120 124" stroke="#112e39" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

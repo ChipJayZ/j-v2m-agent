@@ -1,0 +1,12 @@
+{
+  "id": "demand-discovery",
+  "name": "Demand Discovery Agent",
+  "role": "specialist",
+  "job": "帮助找到一位最近做过该任务的真实参与者，并准备有许可边界的交流入口。",
+  "anti_jobs": ["不抓取联系方式", "不自动发送邀请", "不把回复或下载写成付款证据"],
+  "skills": ["demand-discovery"],
+  "inputs": ["diagnose"],
+  "outputs": ["discover"],
+  "handoff_to": ["ai-application-landing"],
+  "permissions": ["local_case_state"]
+}

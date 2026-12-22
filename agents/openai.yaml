@@ -1,0 +1,4 @@
+interface:
+  display_name: "J V2M"
+  short_description: "把真实任务接到 AI 上，做成能验证的交付"
+  default_prompt: "使用 J V2M，先帮我找到一个真实任务和首位参与者，再把我的能力或 AI 想法收敛成可检查、可试用的小交付。"

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "J V2M feedback event",
+  "type": "object",
+  "required": ["signal", "observed"],
+  "additionalProperties": false,
+  "properties": {
+    "signal": {
+      "type": "string",
+      "enum": ["task_confirmed", "sample_received", "trial_used", "continued_use", "quote_requested", "payment", "no_need", "existing_solution", "praise", "download", "rejected"]
+    },
+    "observed": { "type": "string", "minLength": 1, "maxLength": 2000 },
+    "source": { "type": "string", "maxLength": 4000 },
+    "at": { "type": "string", "maxLength": 80 },
+    "verified": { "type": "boolean" },
+    "evidence_ref": { "type": "string", "maxLength": 4000 }
+  }
+}

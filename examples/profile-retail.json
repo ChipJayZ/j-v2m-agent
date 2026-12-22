@@ -1,0 +1,16 @@
+{
+  "industries": [
+    "零售"
+  ],
+  "skills": [
+    "SQL"
+  ],
+  "channels": [
+    "门店社群"
+  ],
+  "goals": [
+    "节省工时"
+  ],
+  "max_hours": 8,
+  "budget": 100
+}

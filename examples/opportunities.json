@@ -1,0 +1,66 @@
+{
+  "fictional": true,
+  "period": {
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "checked_on": "2026-06-07"
+  },
+  "candidates": [
+    {
+      "event_date": "2026-06-05",
+      "checked_on": "2026-06-07",
+      "technical_stage": "T2",
+      "commercial_stage": "C1",
+      "who": "门店店长",
+      "task": "核对库存差异",
+      "industry": "零售",
+      "skills": [
+        "SQL"
+      ],
+      "channel": "门店社群",
+      "payer": "运营负责人",
+      "goal": "节省工时",
+      "cost": 30,
+      "hours": 4,
+      "advantage": "保留差异行号供复核",
+      "first_test": "抽查十条库存记录，核对漏报和用时",
+      "source_url": "https://example.org/stock"
+    },
+    {
+      "event_date": "2026-06-05",
+      "checked_on": "2026-06-07",
+      "technical_stage": "T2",
+      "commercial_stage": "C1",
+      "who": "产品经理",
+      "task": "生成产品演示短片",
+      "industry": "软件",
+      "skills": [
+        "剪辑"
+      ],
+      "channel": "产品社群",
+      "payer": "产品负责人",
+      "goal": "获客",
+      "cost": 80,
+      "hours": 6,
+      "advantage": "对照功能清单逐镜验收",
+      "first_test": "制作一条十五秒样片，逐镜核对产品功能",
+      "source_url": "https://example.org/video"
+    },
+    {
+      "event_date": "2026-06-05",
+      "checked_on": "2026-06-07",
+      "technical_stage": "T3",
+      "commercial_stage": "C2",
+      "who": "仓库主管",
+      "task": "识别货架空位",
+      "industry": "零售",
+      "skills": [
+        "视觉识别"
+      ],
+      "cost": 800,
+      "hours": 24,
+      "first_test": "标注一张图片检查误报",
+      "source_url": "https://example.org/shelf"
+    }
+  ]
+}

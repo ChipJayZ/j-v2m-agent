@@ -1,0 +1,8 @@
+{
+  "signal": "payment",
+  "observed": "付款事实需要保留订单或收款凭证；本文件只是字段示例，不是作者的交易记录。",
+  "source": "fictional_example_only",
+  "at": "2026-12-13",
+  "verified": false,
+  "evidence_ref": ""
+}

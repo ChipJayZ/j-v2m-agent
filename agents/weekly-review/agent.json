@@ -1,0 +1,26 @@
+{
+  "id": "weekly-review",
+  "name": "weekly-review",
+  "role": "specialist",
+  "job": "核对周报正文、候选和来源，分别给出审查依据与待修问题。",
+  "anti_jobs": [
+    "不虚构来源或交易，不自行联网或发布"
+  ],
+  "skills": [
+    "weekly-review"
+  ],
+  "inputs": [
+    "weekly_brief",
+    "commercial_research",
+    "sources"
+  ],
+  "outputs": [
+    "weekly_review"
+  ],
+  "handoff_to": [
+    "coordinator"
+  ],
+  "permissions": [
+    "local_case_state"
+  ]
+}

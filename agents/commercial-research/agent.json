@@ -1,0 +1,26 @@
+{
+  "id": "commercial-research",
+  "name": "commercial-research",
+  "role": "specialist",
+  "job": "核对采购、定价和支付来源，逐项记录入选和排除依据。",
+  "anti_jobs": [
+    "不虚构来源或交易，不自行联网或发布"
+  ],
+  "skills": [
+    "commercial-research"
+  ],
+  "inputs": [
+    "case",
+    "land",
+    "sources"
+  ],
+  "outputs": [
+    "commercial_research"
+  ],
+  "handoff_to": [
+    "ai-weekly-brief"
+  ],
+  "permissions": [
+    "local_case_state"
+  ]
+}

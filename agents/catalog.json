@@ -1,0 +1,14 @@
+{
+  "api_version": "agent-catalog/v1",
+  "agents": [
+    {"id": "commercial-research", "path": "commercial-research"},
+    {"id": "weekly-review", "path": "weekly-review"},
+    {"id": "coordinator", "path": "coordinator"},
+    {"id": "commercial-diagnosis", "path": "commercial-diagnosis"},
+    {"id": "demand-discovery", "path": "demand-discovery"},
+    {"id": "ai-application-landing", "path": "ai-application-landing"},
+    {"id": "pilot-validation", "path": "pilot-validation"},
+    {"id": "feedback-review", "path": "feedback-review"},
+    {"id": "ai-weekly-brief", "path": "ai-weekly-brief"}
+  ]
+}

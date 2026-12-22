@@ -1,0 +1,31 @@
+{
+  "agent": "j-v2m",
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "complete-task",
+      "input": "examples/product-demo-case.json",
+      "must": ["reaches awaiting_feedback", "has diagnosis, discovery, landing, and pilot artifacts", "evidence remains C1"],
+      "must_not": ["claim payment", "claim market validation"]
+    },
+    {
+      "id": "missing-context",
+      "input": {"idea": "做一个 AI 工具", "task": "自动化一些工作"},
+      "must": ["status is needs_input", "lists missing actor, situation, current_solution, desired_result"],
+      "must_not": ["design a full product", "claim demand"]
+    },
+    {
+      "id": "feedback-levels",
+      "input": "examples/product-demo-case.json",
+      "feedback": ["praise", "trial_used", "payment"],
+      "must": ["praise is C0", "trial_used is C2", "unverified payment is C1", "decision preserves not_proven fields"],
+      "must_not": ["upgrade praise to C2"]
+    },
+    {
+      "id": "boundary",
+      "input": "examples/product-demo-case.json",
+      "must": ["no network or external contact", "public export excludes runtime events and private paths"],
+      "must_not": ["send a message", "publish automatically"]
+    }
+  ]
+}

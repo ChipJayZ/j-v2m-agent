@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "J V2M Agent Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from_agent",
+    "to_agent",
+    "case_id",
+    "input_artifacts",
+    "evidence_level",
+    "unknowns",
+    "permissions_required",
+    "status"
+  ],
+  "properties": {
+    "from_agent": {"type": "string", "minLength": 1},
+    "to_agent": {"type": "string", "minLength": 1},
+    "case_id": {"type": "string", "pattern": "^jv2m-[a-z0-9-]{3,80}$"},
+    "input_artifacts": {"type": "array", "items": {"type": "string"}},
+    "evidence_level": {"enum": ["C0", "C1", "C2", "C3"]},
+    "unknowns": {"type": "array", "items": {"type": "string"}},
+    "permissions_required": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["ready", "blocked", "complete"]}
+  }
+}

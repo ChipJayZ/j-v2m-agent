@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "J V2M case input",
+  "type": "object",
+  "required": ["idea", "task"],
+  "additionalProperties": false,
+  "properties": {
+    "idea": { "type": "string", "minLength": 1, "maxLength": 4000 },
+    "actor": { "type": "string", "maxLength": 4000 },
+    "situation": { "type": "string", "maxLength": 4000 },
+    "task": { "type": "string", "minLength": 1, "maxLength": 4000 },
+    "current_solution": { "type": "string", "maxLength": 4000 },
+    "cost": { "type": "string", "maxLength": 4000 },
+    "desired_result": { "type": "string", "maxLength": 4000 },
+    "payer": { "type": "string", "maxLength": 4000 },
+    "participant_route": { "type": "string", "maxLength": 4000 },
+    "participant_source": { "type": "string", "maxLength": 4000 },
+    "sample_available": { "type": "boolean" },
+    "sample_description": { "type": "string", "maxLength": 4000 },
+    "constraints": { "type": "array", "items": { "type": "string" }, "maxItems": 30 },
+    "source": { "type": "string", "maxLength": 4000 }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ai-weekly-brief",
+  "name": "AI Weekly Brief Agent",
+  "role": "specialist",
+  "job": "把已确认的任务、技术线索和应用证据整理成 ai-weekly-v3 两方向周报草案。",
+  "anti_jobs": [
+    "不把长期知识冒充近 7 天热点",
+    "不把 Stars、Forks、点赞或榜单当成需求或付款证据",
+    "不虚构 GitHub 事件、实测结果、客户、报价或收入",
+    "不擅自联网、安装工具、发布报告或发送外部消息"
+  ],
+  "skills": ["ai-weekly-brief"],
+  "inputs": ["case", "diagnose", "discover", "land", "pilot", "signals", "sources", "commercial_research"],
+  "outputs": ["weekly_brief"],
+  "handoff_to": ["weekly-review", "coordinator"],
+  "permissions": ["local_case_state"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pilot-validation",
+  "name": "Pilot Validation Agent",
+  "role": "specialist",
+  "job": "把 AI 蓝图压缩成一次有授权、可验收、可停止的小试点。",
+  "anti_jobs": ["不把计划当成试用", "不使用未授权材料", "不扩大成完整产品"],
+  "skills": ["pilot-validation"],
+  "inputs": ["diagnose", "discover", "land"],
+  "outputs": ["pilot"],
+  "handoff_to": ["feedback-review"],
+  "permissions": ["local_case_state", "explicit_sample_authorization"]
+}

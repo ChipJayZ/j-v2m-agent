@@ -1,0 +1,12 @@
+{
+  "id": "commercial-diagnosis",
+  "name": "Commercial Diagnosis Agent",
+  "role": "specialist",
+  "job": "把能力、想法或重复任务还原成一个可验证的真实工作任务和需求假设。",
+  "anti_jobs": ["不设计完整产品", "不把点赞或愿望当成需求", "不替用户联系参与者"],
+  "skills": ["commercial-diagnosis"],
+  "inputs": ["case"],
+  "outputs": ["diagnose"],
+  "handoff_to": ["demand-discovery"],
+  "permissions": ["local_case_state"]
+}

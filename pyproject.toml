@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "j-v2m-agent"
+version = "0.4.0"
+description = "J V2M: turn real work into testable AI delivery"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "jayzhao720" }]
+dependencies = []
+
+[project.optional-dependencies]
+weekly = ["Markdown>=3.4", "PyYAML>=6"]
+
+[project.scripts]
+jv2m = "jv2m_agent.cli:main"
+
+[tool.setuptools]
+packages = ["jv2m_agent", "jv2m_agent.bundle"]
+include-package-data = false
+
+[tool.setuptools.package-dir]
+"jv2m_agent.bundle" = "."
+
+[tool.setuptools.package-data]
+"jv2m_agent.bundle" = [
+  "agent.json", "agent.yaml", "AGENT.md", "SKILL.md", "使用文档.md", "agents/catalog.json",
+  "README.md", "README.zh-CN.md", "PROTOCOL.md", "LICENSE", "SECURITY.md",
+  "agents/README.md", "adapters/README.md", "examples/trace.png", "examples/jv2m.svg", "examples/trace-demo.gif", "examples/README.md",
+  "agents/*/AGENT.md", "agents/*/agent.json", "skills/*/SKILL.md",
+  "skills/ai-weekly-brief/references/*.md", "skills/ai-weekly-brief/assets/*.css",
+  "skills/ai-weekly-brief/scripts/*.py", "schemas/*.json", "examples/product-demo-case.json",
+  "examples/trial-feedback.json", "examples/payment-feedback.json", "examples/opportunities.json",
+  "examples/profile-retail.json", "examples/profile-media.json", "examples/observation.json"
+]
